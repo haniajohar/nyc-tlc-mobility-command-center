@@ -1,0 +1,23 @@
+﻿# Raw & Processed Big Data Files
+data/raw/*.parquet
+data/raw/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+
+# Python & DuckDB
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.duckdb
+*.duckdb.wal
+
+# Power BI Temporary & Cache Files
+*.pbix.tmp
+*.pbit.tmp
+~$*.pbix
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
