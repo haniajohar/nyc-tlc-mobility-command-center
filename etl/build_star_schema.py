@@ -1,4 +1,4 @@
-﻿import duckdb
+import duckdb
 from pathlib import Path
 
 RAW_DIR = Path("data/raw")
@@ -50,8 +50,8 @@ def main() -> None:
                 ) AS total_duration_min
             FROM read_parquet('{PARQUET_GLOB}', union_by_name=true)
             WHERE tpep_pickup_datetime IS NOT NULL
-              AND tpep_pickup_datetime >= TIMESTAMP '2025-01-01'
-              AND tpep_pickup_datetime <  TIMESTAMP '2025-07-01'
+              AND tpep_pickup_datetime >= TIMESTAMP '2026-01-01'
+              AND tpep_pickup_datetime <  TIMESTAMP '2027-01-01'
               AND tpep_dropoff_datetime > tpep_pickup_datetime
               AND EPOCH(tpep_dropoff_datetime - tpep_pickup_datetime) BETWEEN 60 AND 14400
               AND trip_distance > 0 AND trip_distance < 200
