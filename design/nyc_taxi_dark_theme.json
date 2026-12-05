@@ -1,0 +1,17 @@
+
+{
+  "name": "NYC Taxi Dark Theme",
+  "dataColors": [
+    "#00D4FF",
+    "#F7B928",
+    "#10B981",
+    "#8B5CF6",
+    "#F43F5E",
+    "#64748B",
+    "#38BDF8",
+    "#A3E635"
+  ],
+  "background": "#0B0F19",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#00D4FF"
+}
