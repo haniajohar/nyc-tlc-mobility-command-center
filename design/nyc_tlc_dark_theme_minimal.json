@@ -1,0 +1,17 @@
+{
+  "name": "NYC TLC Arctic Slate Dark",
+  "dataColors": [
+    "#3B82F6",
+    "#2DD4BF",
+    "#FBBF24",
+    "#8B5CF6",
+    "#F43F5E",
+    "#38BDF8"
+  ],
+  "background": "#111827",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#3B82F6",
+  "maximum": "#1D4ED8",
+  "center": "#1E293B",
+  "minimum": "#111827"
+}

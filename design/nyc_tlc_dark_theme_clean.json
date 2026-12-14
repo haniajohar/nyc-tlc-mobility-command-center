@@ -1,0 +1,39 @@
+{
+  "name": "NYC TLC Arctic Slate Dark",
+  "dataColors": [
+    "#3B82F6",
+    "#2DD4BF",
+    "#FBBF24",
+    "#8B5CF6",
+    "#F43F5E",
+    "#38BDF8"
+  ],
+  "background": "#111827",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#3B82F6",
+  "maximum": "#1D4ED8",
+  "center": "#1E293B",
+  "minimum": "#111827",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFamily": "Segoe UI",
+      "color": "#F8FAFC"
+    },
+    "title": {
+      "fontSize": 12,
+      "fontFamily": "Segoe UI",
+      "color": "#F8FAFC"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFamily": "Segoe UI",
+      "color": "#F8FAFC"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFamily": "Segoe UI",
+      "color": "#94A3B8"
+    }
+  }
+}
